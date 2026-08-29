@@ -1,0 +1,13 @@
+{
+  "name": "shopify-quickbooks-bridge",
+  "version": "1.0.0",
+  "description": "Receives Shopify orders/create webhooks and creates QuickBooks Online Sales Receipts",
+  "private": true,
+  "license": "MIT",
+  "dependencies": {
+    "node-fetch": "^2.7.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
